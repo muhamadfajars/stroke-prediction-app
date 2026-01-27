@@ -30,7 +30,7 @@ st.markdown(
 
 # --- 2. LOAD MODEL ---
 # Karena Anda pakai Opsi B, pastikan nama filenya sesuai dengan yang Anda simpan di Colab
-model_filename = 'stroke_prediction_pipeline_smote.pkl' 
+model_filename = 'stroke_prediction_pipeline.pkl' 
 
 try:
     pipeline = joblib.load(model_filename)
