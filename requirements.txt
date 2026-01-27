@@ -3,5 +3,5 @@ pandas
 numpy
 joblib
 plotly
-scikit-learn
-imblearn
+scikit-learn==1.7.2
+imbalanced-learn
