@@ -63,7 +63,7 @@ def calculate_clinical_risk(age, hypertension, heart_disease, glucose, bmi, smok
 
 # --- 2. INITIALIZE ML PIPELINE ---
 try:
-    pipeline = joblib.load('stroke_prediction_pipeline_smote.pkl')
+    pipeline = joblib.load('stroke_prediction_pipeline.pkl')
 except FileNotFoundError:
     # Fallback to Clinical Mode if artifact is missing
     st.error("⚠️ Warning: Model artifact not found. Switching to Clinical Heuristic Mode.")
